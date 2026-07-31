@@ -6,7 +6,7 @@ function calculerMoyenne(){
     let notes = [12, 15, 8];
     let somme = 0;
     let moyenne;
-    for(let i = 1 ; i <= notes.length ; i++){
+    for(let i = 0 ; i <= notes.length ; i++){
         somme += notes[i];
     }
     moyenne = somme / notes.length;
@@ -98,3 +98,9 @@ function rechercherLivre(){
 }
 
 rechercherLivre("3");
+
+console.log("Énoncé exercices n° 4 - Partie 3")
+
+function emprunterLivre(){
+
+}
