@@ -5,11 +5,10 @@ console.log("Énoncé exercices n° 4 - Partie 1")
 function calculerMoyenne(){
     let notes = [12, 15, 8];
     let somme = 0;
-    let moyenne;
-    for(let i = 0 ; i <= notes.length ; i++){
+    for(let i = 0 ; i < notes.length ; i++){
         somme += notes[i];
     }
-    moyenne = somme / notes.length;
+    let moyenne = somme / notes.length;
     console.log(moyenne);
 }
 
@@ -84,7 +83,7 @@ afficherLivres();
 
 // ----------------------- Partie 3 - Non terminée -----------------------
 
-console.log("Énoncé exercices n° 3 - Partie 3")
+console.log("Énoncé exercices n° 3 - Partie 3 (Non terminée)")
 
 function rechercherLivre(){
     for (let i = 0 ; i < livres.length; i++){
