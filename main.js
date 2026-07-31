@@ -44,8 +44,7 @@ tab10();
 
 console.log("Énoncé exercices n° 2 - Partie 2")
 
-function calculerPrixTTC(prixHT, prixTVA)
-{
+function calculerPrixTTC(prixHT, prixTVA){
     return (prixHT * prixTVA) + prixHT;
     
 }
@@ -55,3 +54,47 @@ function calculerPrixTTC(prixHT, prixTVA)
 
 
 // ----------------------- Partie 3 -----------------------
+
+
+console.log("Énoncé exercices n° 1 - Partie 3")
+
+let livres = [["1984","Orwell",1949,true],["Le Seigneur des Anneaux","Tolkien",1954,false],[ "Harry Potter","Rowling",1997,true],["Fondation","Asimov",1951,true]];
+
+
+console.log("Énoncé exercices n° 2 - Partie 3")
+
+function afficherLivres(){
+    for (let i = 0; i < 4; i++){
+        titre = livres[i][0];
+        auteur = livres[i][1];
+        date = livres[i][2];
+        statut = livres[i][3];
+
+        if(livres[i][3] == true){
+            statut ="disponible";
+        } else {
+            statut="emprunté";
+        }
+
+        console.log((i+1) + " . " + titre + ", par " + auteur + " (" + date + ") " + " - " + statut);
+    }
+}
+
+afficherLivres();
+
+// ----------------------- Partie 3 - Non terminée -----------------------
+
+console.log("Énoncé exercices n° 3 - Partie 3")
+
+function rechercherLivre(){
+    for (let i = 0 ; i < livres.length; i++){
+    if(titre == livres[i][0]){
+        console.log("Recherche du livre :" + titre);
+    } else {
+        console.log("Livre non disponible");
+    }
+    }
+    
+}
+
+rechercherLivre("3");
